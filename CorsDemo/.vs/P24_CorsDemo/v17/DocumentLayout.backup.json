@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourcesharingweb\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|solutionrelative:resourcesharingweb\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourcesharingweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|solutionrelative:resourcesharingweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourcesharingweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|solutionrelative:resourcesharingweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourcesharingweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|solutionrelative:resourcesharingweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourcesharingweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE8F6E58-DCEF-4B63-BFF4-26827BE62D5A}|ResourceSharingWeb\\ResourceSharingWeb.csproj|solutionrelative:resourcesharingweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourceconsumingweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|solutionrelative:resourceconsumingweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourceconsumingweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|solutionrelative:resourceconsumingweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourceconsumingweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|solutionrelative:resourceconsumingweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|d:\\education\\funnycode\\study\\asp.net\\corsdemo\\resourceconsumingweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F49B4F-09FF-48AE-A124-9A88BE62BD11}|ResourceConsumingWeb\\ResourceConsumingWeb.csproj|solutionrelative:resourceconsumingweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ResourceSharingWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ResourceSharingWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T08:36:39.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ResourceSharingWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ResourceSharingWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T08:36:38.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Program.cs",
+              "RelativeDocumentMoniker": "ResourceSharingWeb\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Program.cs",
+              "RelativeToolTip": "ResourceSharingWeb\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T08:24:20.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ResourceConsumingWeb\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ResourceConsumingWeb\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T08:23:54.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ResourceSharingWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ResourceSharingWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T08:01:01.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ResourceConsumingWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ResourceConsumingWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T07:55:43.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Program.cs",
+              "RelativeDocumentMoniker": "ResourceConsumingWeb\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Program.cs",
+              "RelativeToolTip": "ResourceConsumingWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T07:55:39.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ResourceConsumingWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceConsumingWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ResourceConsumingWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T07:48:34.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiController.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Controllers\\ApiController.cs",
+              "RelativeDocumentMoniker": "ResourceSharingWeb\\Controllers\\ApiController.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\CorsDemo\\ResourceSharingWeb\\Controllers\\ApiController.cs",
+              "RelativeToolTip": "ResourceSharingWeb\\Controllers\\ApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T07:43:06Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

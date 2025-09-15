@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P25_RateLimiting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA63104-E83E-47AC-AAD8-4DF8DBDABC48}|RateLimitingDemo\\RateLimitingDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p25_ratelimiting\\ratelimitingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA63104-E83E-47AC-AAD8-4DF8DBDABC48}|RateLimitingDemo\\RateLimitingDemo.csproj|solutionrelative:ratelimitingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA63104-E83E-47AC-AAD8-4DF8DBDABC48}|RateLimitingDemo\\RateLimitingDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p25_ratelimiting\\ratelimitingdemo\\controllers\\apicontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA63104-E83E-47AC-AAD8-4DF8DBDABC48}|RateLimitingDemo\\RateLimitingDemo.csproj|solutionrelative:ratelimitingdemo\\controllers\\apicontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiController1.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P25_RateLimiting\\RateLimitingDemo\\Controllers\\ApiController1.cs",
+              "RelativeDocumentMoniker": "RateLimitingDemo\\Controllers\\ApiController1.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P25_RateLimiting\\RateLimitingDemo\\Controllers\\ApiController1.cs",
+              "RelativeToolTip": "RateLimitingDemo\\Controllers\\ApiController1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:29:50.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P25_RateLimiting\\RateLimitingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "RateLimitingDemo\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P25_RateLimiting\\RateLimitingDemo\\Program.cs",
+              "RelativeToolTip": "RateLimitingDemo\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T08:55:55.841Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

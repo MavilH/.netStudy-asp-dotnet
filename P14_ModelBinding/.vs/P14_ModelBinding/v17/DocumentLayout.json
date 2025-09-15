@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBindingDemo.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\studycode\\p14_modelbinding\\modelbinding\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBindingDemo.csproj|solutionrelative:modelbinding\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBindingDemo.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\studycode\\p14_modelbinding\\modelbinding\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBindingDemo.csproj|solutionrelative:modelbinding\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBindingDemo.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\studycode\\p14_modelbinding\\modelbinding\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBindingDemo.csproj|solutionrelative:modelbinding\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBinding.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\studycode\\p14_modelbinding\\modelbinding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}|ModelBinding\\ModelBinding.csproj|solutionrelative:modelbinding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "ModelBinding\\Models\\Person.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Models\\Person.cs",
+              "RelativeToolTip": "ModelBinding\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:59:32.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ModelBinding\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ModelBinding\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:45:13.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DemoController.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Controllers\\DemoController.cs",
+              "RelativeDocumentMoniker": "ModelBinding\\Controllers\\DemoController.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Controllers\\DemoController.cs",
+              "RelativeToolTip": "ModelBinding\\Controllers\\DemoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:36:09.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Program.cs",
+              "RelativeDocumentMoniker": "ModelBinding\\Program.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\StudyCode\\P14_ModelBinding\\ModelBinding\\Program.cs",
+              "RelativeToolTip": "ModelBinding\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCMAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:00:40.797Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

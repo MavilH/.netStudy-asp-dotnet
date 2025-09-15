@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ResourceSharingWeb\\ResourceSharingWeb.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ResourceConsumingWeb\\ResourceConsumingWeb.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

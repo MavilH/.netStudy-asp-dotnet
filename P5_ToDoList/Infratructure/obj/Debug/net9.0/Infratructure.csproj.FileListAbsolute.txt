@@ -1,0 +1,17 @@
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\bin\Debug\net9.0\Infratructure.deps.json
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\bin\Debug\net9.0\Infratructure.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\bin\Debug\net9.0\Infratructure.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\bin\Debug\net9.0\Entitiess.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\bin\Debug\net9.0\UseCase.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\bin\Debug\net9.0\Entitiess.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\bin\Debug\net9.0\UseCase.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratructure.csproj.AssemblyReference.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratructure.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratructure.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratructure.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratru.4D9A8053.Up2Date
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratructure.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\refint\Infratructure.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\Infratructure.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Infratructure\obj\Debug\net9.0\ref\Infratructure.dll

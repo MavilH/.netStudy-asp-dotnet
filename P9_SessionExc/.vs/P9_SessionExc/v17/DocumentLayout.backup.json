@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\mysession\\imysessionstorageegine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\mysession\\imysessionstorageegine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\mysession\\imysessionstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\mysession\\imysessionstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\mysession\\mysession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\mysession\\mysession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\mysession\\filemysessionstorageengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\mysession\\filemysessionstorageengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\mysession\\mysessionstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\mysession\\mysessionstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\mysession\\mysessionext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\mysession\\mysessionext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|d:\\education\\funnycode\\study\\asp.net\\p9_sessionexc\\sessionexc\\sessionexc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9D6BF975-AF1A-4184-B9D6-EB60AA698A1B}|SessionExc\\SessionExc.csproj|solutionrelative:sessionexc\\sessionexc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Program.cs",
+              "RelativeDocumentMoniker": "SessionExc\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Program.cs",
+              "RelativeToolTip": "SessionExc\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T14:31:03.078Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SessionExc\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SessionExc\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:06:47.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SessionExc\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "SessionExc\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:03:48.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileMySessionStorageEngine.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\FileMySessionStorageEngine.cs",
+              "RelativeDocumentMoniker": "SessionExc\\MySession\\FileMySessionStorageEngine.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\FileMySessionStorageEngine.cs",
+              "RelativeToolTip": "SessionExc\\MySession\\FileMySessionStorageEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:31:13.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IMySessionStorageEgine.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\IMySessionStorageEgine.cs",
+              "RelativeDocumentMoniker": "SessionExc\\MySession\\IMySessionStorageEgine.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\IMySessionStorageEgine.cs",
+              "RelativeToolTip": "SessionExc\\MySession\\IMySessionStorageEgine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:21:25.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MySessionStorage.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\MySessionStorage.cs",
+              "RelativeDocumentMoniker": "SessionExc\\MySession\\MySessionStorage.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\MySessionStorage.cs",
+              "RelativeToolTip": "SessionExc\\MySession\\MySessionStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:20:29.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMySessionStorage.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\IMySessionStorage.cs",
+              "RelativeDocumentMoniker": "SessionExc\\MySession\\IMySessionStorage.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\IMySessionStorage.cs",
+              "RelativeToolTip": "SessionExc\\MySession\\IMySessionStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:05:10.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MySession.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\MySession.cs",
+              "RelativeDocumentMoniker": "SessionExc\\MySession\\MySession.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\MySession.cs",
+              "RelativeToolTip": "SessionExc\\MySession\\MySession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:01:34.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "SessionExc\\GlobalUsing.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\GlobalUsing.cs",
+              "RelativeToolTip": "SessionExc\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T14:58:13.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MySessionExt.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\MySessionExt.cs",
+              "RelativeDocumentMoniker": "SessionExc\\MySession\\MySessionExt.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\MySession\\MySessionExt.cs",
+              "RelativeToolTip": "SessionExc\\MySession\\MySessionExt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T14:55:51.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SessionExc",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\SessionExc.csproj",
+              "RelativeDocumentMoniker": "SessionExc\\SessionExc.csproj",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\SessionExc.csproj",
+              "RelativeToolTip": "SessionExc\\SessionExc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-08T14:55:20.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SessionExc\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P9_SessionExc\\SessionExc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SessionExc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T14:52:39.483Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

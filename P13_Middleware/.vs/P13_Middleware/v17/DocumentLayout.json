@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p13_middleware\\middlewaredemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|solutionrelative:middlewaredemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p13_middleware\\middlewaredemo\\middleware\\clientinfomiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|solutionrelative:middlewaredemo\\middleware\\clientinfomiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p13_middleware\\middlewaredemo\\middleware\\clientinfomiddlewareext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|solutionrelative:middlewaredemo\\middleware\\clientinfomiddlewareext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p13_middleware\\middlewaredemo\\controllers\\clientinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|solutionrelative:middlewaredemo\\controllers\\clientinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p13_middleware\\middlewaredemo\\clientinforepository\\iclientinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|solutionrelative:middlewaredemo\\clientinforepository\\iclientinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p13_middleware\\middlewaredemo\\clientinforepository\\clientinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|solutionrelative:middlewaredemo\\clientinforepository\\clientinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|d:\\education\\funnycode\\study\\asp.net\\p13_middleware\\middlewaredemo\\models\\clientinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C882FA0B-3926-4C15-B8E8-AAE77DA2EB27}|MiddlewareDemo\\MiddlewareDemo.csproj|solutionrelative:middlewaredemo\\models\\clientinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Program.cs",
+              "RelativeDocumentMoniker": "MiddlewareDemo\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Program.cs",
+              "RelativeToolTip": "MiddlewareDemo\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T03:40:37.783Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientInfoMiddlewareExt.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Middleware\\ClientInfoMiddlewareExt.cs",
+              "RelativeDocumentMoniker": "MiddlewareDemo\\Middleware\\ClientInfoMiddlewareExt.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Middleware\\ClientInfoMiddlewareExt.cs",
+              "RelativeToolTip": "MiddlewareDemo\\Middleware\\ClientInfoMiddlewareExt.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T04:39:46.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientInfoMiddleware.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Middleware\\ClientInfoMiddleware.cs",
+              "RelativeDocumentMoniker": "MiddlewareDemo\\Middleware\\ClientInfoMiddleware.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Middleware\\ClientInfoMiddleware.cs",
+              "RelativeToolTip": "MiddlewareDemo\\Middleware\\ClientInfoMiddleware.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T03:06:36.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientInfoRepository.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\ClientInfoRepository\\ClientInfoRepository.cs",
+              "RelativeDocumentMoniker": "MiddlewareDemo\\ClientInfoRepository\\ClientInfoRepository.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\ClientInfoRepository\\ClientInfoRepository.cs",
+              "RelativeToolTip": "MiddlewareDemo\\ClientInfoRepository\\ClientInfoRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T00:40:18.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IClientInfoRepository.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\ClientInfoRepository\\IClientInfoRepository.cs",
+              "RelativeDocumentMoniker": "MiddlewareDemo\\ClientInfoRepository\\IClientInfoRepository.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\ClientInfoRepository\\IClientInfoRepository.cs",
+              "RelativeToolTip": "MiddlewareDemo\\ClientInfoRepository\\IClientInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T00:39:06.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientInfo.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Models\\ClientInfo.cs",
+              "RelativeDocumentMoniker": "MiddlewareDemo\\Models\\ClientInfo.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Models\\ClientInfo.cs",
+              "RelativeToolTip": "MiddlewareDemo\\Models\\ClientInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T00:17:17.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientInfoController.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Controllers\\ClientInfoController.cs",
+              "RelativeDocumentMoniker": "MiddlewareDemo\\Controllers\\ClientInfoController.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P13_Middleware\\MiddlewareDemo\\Controllers\\ClientInfoController.cs",
+              "RelativeToolTip": "MiddlewareDemo\\Controllers\\ClientInfoController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T00:12:50.151Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

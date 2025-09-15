@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModelBindingDemo", "ModelBinding\ModelBindingDemo.csproj", "{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57AB6D49-7ED3-4FFF-81E3-B2CE8B601EDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A78A7FD8-C6FE-4FC7-9414-D106323223BE}
+	EndGlobalSection
+EndGlobal

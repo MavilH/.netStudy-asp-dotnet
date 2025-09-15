@@ -1,0 +1,16 @@
+﻿@model ToDoList.Models.ToDoListViewModel
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">To Do List</h1>
+    <ul>
+        @foreach(var item in Model.Items)
+        {
+            <li>@item.Text</li>
+        }
+        <a class="btn btn-primary" href="Home/Add">Add</a>
+    </ul>
+    
+</div>

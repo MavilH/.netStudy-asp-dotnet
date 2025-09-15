@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|d:\\education\\funnycode\\study\\asp.net\\p4_routing\\routing\\views\\collection\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|solutionrelative:routing\\views\\collection\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|d:\\education\\funnycode\\study\\asp.net\\p4_routing\\routing\\controllers\\collectioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|solutionrelative:routing\\controllers\\collectioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|d:\\education\\funnycode\\study\\asp.net\\p4_routing\\routing\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|solutionrelative:routing\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|d:\\education\\funnycode\\study\\asp.net\\p4_routing\\routing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|solutionrelative:routing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|d:\\education\\funnycode\\study\\asp.net\\p4_routing\\routing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21A4BD-284E-4BF2-8CA2-28C2442AEC4B}|Routing\\Routing.csproj|solutionrelative:routing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Views\\Collection\\Index.cshtml",
+              "RelativeDocumentMoniker": "Routing\\Views\\Collection\\Index.cshtml",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Views\\Collection\\Index.cshtml",
+              "RelativeToolTip": "Routing\\Views\\Collection\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T14:16:35.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Program.cs",
+              "RelativeDocumentMoniker": "Routing\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Program.cs",
+              "RelativeToolTip": "Routing\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:08:56.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CollectionController.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Controllers\\CollectionController.cs",
+              "RelativeDocumentMoniker": "Routing\\Controllers\\CollectionController.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Controllers\\CollectionController.cs",
+              "RelativeToolTip": "Routing\\Controllers\\CollectionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:04:59.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Routing\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Routing\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:04:57.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Routing\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\ASP.Net\\P4_Routing\\Routing\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Routing\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:04:54.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\bin\Debug\net9.0\UseCase.deps.json
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\bin\Debug\net9.0\UseCase.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\bin\Debug\net9.0\UseCase.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\bin\Debug\net9.0\Entitiess.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\bin\Debug\net9.0\Entitiess.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.csproj.AssemblyReference.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.csproj.Up2Date
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\refint\UseCase.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\UseCase.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\UseCase\obj\Debug\net9.0\ref\UseCase.dll

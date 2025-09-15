@@ -1,0 +1,11 @@
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\bin\Debug\net9.0\Entitiess.deps.json
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\bin\Debug\net9.0\Entitiess.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\bin\Debug\net9.0\Entitiess.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\Entitiess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\Entitiess.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\Entitiess.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\Entitiess.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\Entitiess.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\refint\Entitiess.dll
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\Entitiess.pdb
+D:\Education\FunnyCode\Study\ASP.Net\P5_ToDoList\Entitiess\obj\Debug\net9.0\ref\Entitiess.dll
